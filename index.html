@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaida Larnyoh | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Trebuchet MS', 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe5ec, #e0f4ff, #f5e6ff);
+            color: #222;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: linear-gradient(90deg, #7b5cff, #ff78a5);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #f8f8f8;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ff78a5;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 70px 20px;
+            gap: 60px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .hero img {
+            width: 380px !important;
+            height: 380px !important;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto;
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero-text h2 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            color: #6b3fd6;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: linear-gradient(135deg, rgba(255,255,255,0.88), rgba(245,240,255,0.95));
+            padding: 32px;
+            border-radius: 22px;
+            border: 1px solid rgba(255,255,255,0.7);
+            box-shadow: 0 10px 30px rgba(108,99,255,0.12);
+        }
+
+        .section h3 {
+            margin-bottom: 15px;
+            font-size: 22px;
+            border-left: 5px solid #ff78a5;
+            padding-left: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            line-height: 1.8;
+        }
+
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job-title {
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        footer {
+            background: transparent;
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Jaida Larnyoh</h1>
+    <div>
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+        <!-- THESE FILES MUST EXIST IN YOUR GITHUB REPO -->
+        <a href="app.html">Web Game</a>
+        <a href="scratch.html">Cheetah Girls Page</a>
+    </div>
+</nav>
+
+<section class="hero" id="about">
+    <img src="Images/Jaida2.jpg" alt="Jaida Photo">
+    <div class="hero-text">
+        <h2>Hello, I'm Jaida 👋</h2>
+        <p>
+            Highly motivated and creative individual with experience in leadership, event coordination, and audio
+            production.
+            Passionate about music, teamwork, and building meaningful experiences through media and performance.
+        </p>
+    </div>
+</section>
+
+<section class="section" id="resume">
+    <h3>Summary</h3>
+    <p>
+        Driven high school graduate with strong leadership, communication, and technical skills.
+    </p>
+</section>
+
+<section class="section">
+    <h3>Skills</h3>
+    <ul>
+        <li>Leadership & communication</li>
+        <li>Organizational skills</li>
+        <li>Microsoft Office Suite</li>
+        <li>Audio recording & live sound setup</li>
+        <li>Fast learner & adaptable</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h3>Education</h3>
+    <p><strong>Highland High School</strong> — Palmdale, California</p>
+    <p>2021 – 2024</p>
+    <ul>
+        <li>Principal’s Honor Roll (2021–2024)</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h3>Experience</h3>
+
+    <div class="job">
+        <div class="job-title">BYU Stadium of Fire Event Staff</div>
+        <ul>
+            <li>Managed crowd control</li>
+            <li>Supported live event operations</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-title">BYU Audio Production Assistant</div>
+        <ul>
+            <li>Assisted in live recordings</li>
+            <li>Worked with sound equipment</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h3>Contact</h3>
+    <p><strong>Phone:</strong> <a href="tel:3853688139">(385)-368-8139</a></p>
+    <p><strong>Email:</strong> <a href="mailto:larnyohjm@gmail.com">larnyohjm@gmail.com</a></p>
+</section>
+
+<section class="section" id="projects">
+    <h3>Projects</h3>
+    <ul>
+        <li><a href="app.html">Interactive Web Game</a></li>
+        <li><a href="scratch.html">Cheetah Girls Page</a></li>
+    </ul>
+</section>
+
+<footer>
+    © 2026 Jaida Larnyoh | Built with HTML & CSS
+</footer>
+
+</body>
+</html>

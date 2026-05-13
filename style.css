@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Montserrat', sans-serif;
+
+    background-color: #C19A6B;
+
+    background-image:
+    radial-gradient(circle at 20% 20%, #5a3b1e 2%, transparent 3%),
+    radial-gradient(circle at 80% 40%, #5a3b1e 2%, transparent 3%),
+    radial-gradient(circle at 40% 80%, #5a3b1e 2%, transparent 3%);
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #fffaf4;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    padding: 40px;
+}
+
+/* HEADER NAME */
+h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 60px;
+    text-align: center;
+    margin: 10px 0 5px 0;
+    letter-spacing: 2px;
+    color: #3f2415;
+}
+
+/* TAGLINE */
+.tagline {
+    text-align: center;
+    color: #6a3d22;
+    font-size: 18px;
+}
+
+/* LOGO */
+.logo {
+    width: 70px;
+    display: block;
+    margin: 10px auto 0 auto;
+    border-radius: 10px;
+}
+
+/* MAIN PHOTO */
+.main-photo {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #3f2415;
+    display: block;
+    margin: 25px auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+/* SECTION TITLES */
+h2 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 34px;
+    border-left: 6px solid #3f2415;
+    padding-left: 12px;
+    color: #3f2415;
+    letter-spacing: 1px;
+}
+
+/* TEXT */
+p, li {
+    color: #333;
+    line-height: 1.7;
+}
+
+/* EXPERIENCE BOX */
+.job {
+    background: #f3e6d8;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* HOVER EFFECTS */
+.gallery img,
+.main-photo,
+.logo {
+    transition: all 0.35s ease;
+}
+
+/* GROW ON HOVER */
+.gallery img:hover,
+.main-photo:hover,
+.logo:hover {
+    transform: scale(1.1);
+    filter: brightness(1.05);
+}
+
+/* GALLERY IMAGES */
+.gallery img {
+    width: 160px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* VIDEO */
+video {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* BUTTON */
+button {
+    background: #3f2415;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto 0 auto;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: black;
+    transform: scale(1.05);
+}
